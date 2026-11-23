@@ -4,6 +4,13 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 23 November 2026
+
+### Dashboard
+- Staff screens refresh when you return after 30 minutes away. Turn on **Keep this display live while idle** in the sidebar for a shared workshop display.
+
+---
+
 ## 18 November 2026
 
 ### Bookings
