@@ -4,6 +4,18 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 4 December 2026
+
+### Tickets and scheduling
+- **Diagnostic due dates** — Set a diagnosis deadline separately from the repair deadline. Completed diagnoses leave the outstanding schedule and remain visible in History.
+- **Pages for Tickets and Leads** — Jump between pages of results without repeated rows building up in the list.
+
+### Invoicing
+- **Standalone invoices** — Bill a customer for goods or services directly from the Invoices page, without opening a repair ticket.
+- **Monthly invoice drafts** — Schedule an invoice to repeat each month, then review and send each new draft from your invoice list.
+
+---
+
 ## 23 November 2026
 
 ### Dashboard
