@@ -4,6 +4,18 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 9 December 2026
+
+### Catalogue
+- **Invoices keep catalogue stock up to date** — Finalising an invoice now takes its catalogue items out of stock, and unlocking it puts them back. A trade-in device sold on an invoice is marked as sold automatically and linked to that invoice.
+
+### Trade-ins
+- **Customer-ready trade-in sale receipts** — Record who bought a trade-in device and download a receipt you can hand to them. It shows the device, price and buyer, never your costs or profit, and uses the correct wording for VAT Margin Scheme sales.
+- **Trade-in sales in revenue reports** — The Revenue report now shows trade-in sales for the selected period next to invoiced revenue, with a combined total and a CSV export. Selling a trade-in device from catalogue stock now completes its trade-in sale too.
+- **Trade-in VAT in the quarterly VAT summary** — The VAT summary now includes VAT on trade-in sales. VAT Margin Scheme sales use the sale price less the price you paid, as HMRC requires, without deducting refurbishment costs.
+
+---
+
 ## 4 December 2026
 
 ### Tickets and scheduling
