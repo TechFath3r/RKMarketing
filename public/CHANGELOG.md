@@ -4,6 +4,13 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 10 December 2026
+
+### Scheduling
+- **Recognise visits in Google Calendar** — Visits in your connected Google Calendar now show the customer's name and device where available. Use Refresh calendar entries in booking settings to update upcoming visits already in your calendar. Archiving an enquiry no longer removes its confirmed visit from the diary: it stays until the visit is completed or cancelled.
+
+---
+
 ## 9 December 2026
 
 ### Catalogue
