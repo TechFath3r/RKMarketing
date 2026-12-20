@@ -4,6 +4,16 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 20 December 2026
+
+### Phones
+- **Ticket pages that fit your phone** — Tickets no longer scroll sideways on a phone. The header, device details, quotes and invoice lines rearrange to fit the screen, and long serials, emails and tracking numbers wrap instead of running off the edge.
+- **A phone-friendly Tickets list** — On a phone, each ticket is one tappable row showing its reference, customer, device and status, with overdue and needs-reply flags underneath.
+- **Customers, Schedule and the Dashboard on your phone** — Customers and scheduled visits show as tappable rows instead of cut-off tables, Dashboard figures sit two to a row, and no page scrolls sideways any more.
+- **Feels more at home on iPhone** — Tapping a text field no longer zooms the page in, the app sits neatly around the notch and home indicator when added to your Home Screen, and photo delete buttons work on touch screens.
+
+---
+
 ## 10 December 2026
 
 ### Scheduling
