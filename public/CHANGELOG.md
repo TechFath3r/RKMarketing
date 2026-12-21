@@ -4,6 +4,17 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 21 December 2026
+
+### Integrations
+- **Ready-made requests for your assistant (AI pilot)** — Pick a daily briefing, a handover for one repair, updates for the customers of overdue repairs, a review of any period against the one before, or a list of unpaid invoices. Your assistant gathers the details from RepairKeeper, and drafts customer updates for you to check before anything is sent.
+- **Ask your assistant about the shop's figures (AI pilot)** — On plans that include Reports, assistants can answer questions about turnaround, each technician's current workload, revenue and outstanding invoices, customers and parts usage, using the same figures as the Reports page. Each member still chooses which figures to share.
+- **Share repair details without edit access (AI pilot)** — Members can now let an assistant read faults, diagnoses, work done and notes without also letting it change them.
+- **Approve from your assistant app (AI pilot)** — When a change needs approval, supported assistant apps now open the RepairKeeper approval page for you. Shops can also let members approve or deny inside the assistant app itself under **Where to approve** in AI Integrations. This is off by default.
+- **Assistant activity (AI pilot)** — AI Integrations now shows what assistants did over the last 90 days, including changes, approvals and settings updates. Settings managers see the whole shop, and other members see their own connections.
+
+---
+
 ## 20 December 2026
 
 ### Phones
