@@ -4,6 +4,15 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 23 December 2026
+
+### AI integrations
+- **Connect your AI assistant to your shop** — Ask Claude what is overdue, get a handover for a repair, review last month's figures or have it update a ticket for you. Now open to every shop on Standard and above. A settings manager turns it on in Settings → AI Integrations.
+- **You decide what it can do** — Each person chooses what to share when they connect, and an assistant never has more access than they do. Payments and prices, customer messages, deletions and staff access wait for your approval until your shop chooses otherwise.
+- **Simpler Claude setup** — Add your shop's server address in Claude and sign in to RepairKeeper. There are no keys or client details to copy.
+
+---
+
 ## 21 December 2026
 
 ### Integrations
