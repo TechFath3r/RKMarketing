@@ -2,14 +2,13 @@
 import FeatureDetail from "./FeatureDetail.astro";
 ---
 
-<section class="py-20 sm:py-28">
+<section class="py-20 sm:py-28 bg-slate-50">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="reveal">
       <FeatureDetail
-        title="Connect your tools, agents, and automations"
-        subtitle="RepairKeeper has a full REST API with org-scoped keys. Connect AI agents, Zapier, Make, or your own software — and automate the repetitive parts of running a repair shop."
+        title="Connect your other tools and automations"
+        subtitle="RepairKeeper has a full REST API with org-scoped keys. Connect Zapier, Make, or your own software — and automate the repetitive parts of running a repair shop."
         badge="Open API"
-        reverse
         items={[
           {
             icon: "code",
@@ -18,8 +17,8 @@ import FeatureDetail from "./FeatureDetail.astro";
           },
           {
             icon: "cpu",
-            title: "AI agent integration",
-            description: "Connect Claude, GPT, or any agent platform. Agents can open tickets from emails, chase invoices, update statuses, reorder stock, and send customer updates — without you touching anything."
+            title: "Build your own AI agent",
+            description: "Give an agent an API key with only the access it needs, and build it around how your shop works. To use Claude, you don't need the API: connect it directly."
           },
           {
             icon: "key",
@@ -72,7 +71,7 @@ import FeatureDetail from "./FeatureDetail.astro";
                   <div class="flex h-6 w-6 items-center justify-center rounded bg-violet-500/20">
                     <svg class="h-3.5 w-3.5 text-violet-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2" /></svg>
                   </div>
-                  <span class="text-xs font-medium text-slate-300">Claude / AI</span>
+                  <span class="text-xs font-medium text-slate-300">AI agents</span>
                 </div>
                 <div class="flex items-center gap-2 rounded-lg bg-slate-800/80 px-3 py-2 ring-1 ring-slate-700/50">
                   <div class="flex h-6 w-6 items-center justify-center rounded bg-orange-500/20">
@@ -151,7 +150,7 @@ import FeatureDetail from "./FeatureDetail.astro";
           </div>
         </div>
       </FeatureDetail>
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-6 lg:justify-end">
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-6 lg:justify-start">
         <a href="/api-reference" class="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-primary-dark">
           View API Reference
           <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>

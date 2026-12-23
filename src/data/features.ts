@@ -68,4 +68,11 @@ export const features: Feature[] = [
     icon: "team",
     href: "/repair-shop-team-management",
   },
+  {
+    title: "AI Assistant",
+    description:
+      "Connect Claude and ask about your shop in plain English. It looks things up and does the admin, with your approval on changes that matter.",
+    icon: "message-square",
+    href: "/repair-shop-ai-assistant",
+  },
 ];

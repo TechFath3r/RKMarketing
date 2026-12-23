@@ -85,9 +85,14 @@ export const faqs: FAQItem[] = [
       "RepairKeeper includes reports for repair summaries, revenue tracking, customer insights, and inventory analysis. Export your data as CSV for use in spreadsheets or accounting software. The dashboard gives you a real-time overview of key metrics, upcoming deadlines, and unactioned leads.",
   },
   {
+    question: "Can I use an AI assistant with RepairKeeper?",
+    answer:
+      "Yes, on Standard and above. Connect your own Claude account, then ask about your repairs in plain English or have it do the admin, such as creating a ticket or drafting customer updates. You choose what it can see. Customer messages, financial changes, deletions and staff access wait for your approval unless you switch that off. It's optional, and off until you turn it on.",
+  },
+  {
     question: "Can I integrate RepairKeeper with other tools?",
     answer:
-      "RepairKeeper supports configurable webhooks that fire on key events like ticket creation, lead submission, and invoice creation. You can also sync your calendar via iCal, export data as CSV, and configure custom SMTP for email sending.",
+      "Yes. Standard and above include a REST API and configurable webhooks that fire on key events like ticket creation, lead submission, and invoice creation. You can also sync your calendar via iCal, export data as CSV, and configure custom SMTP for email sending.",
   },
   {
     question: "How do I get started?",

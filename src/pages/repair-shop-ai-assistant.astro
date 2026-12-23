@@ -1,0 +1,264 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Header from "@components/Header.astro";
+import Footer from "@components/Footer.astro";
+import Icon from "@components/Icon.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+import FeatureDetail from "@components/FeatureDetail.astro";
+import AiConversation from "@components/AiConversation.astro";
+
+const questions = [
+  { q: "Which AI assistants work with RepairKeeper?", a: "Claude, from Anthropic. RepairKeeper connects using MCP, an open standard for linking assistants to other software, so more can follow. If you use a different assistant, tell us which one." },
+  { q: "Which plans include it, and does it cost extra?", a: "It is included in Standard, Pro and Enterprise at no extra RepairKeeper charge, and you can use it during a free trial of those plans. You need your own Claude account. Claude's free plan can connect to RepairKeeper, although Anthropic sets its own usage limits." },
+  { q: "Can it message customers or change invoices without asking?", a: "Not unless you allow it. Customer messages, financial changes, deletions and staff access all wait for approval to begin with. Someone who manages your shop settings can switch off any of those approvals if you would rather it got on with the job." },
+  { q: "What can it see?", a: "Only what each person chooses to share when they connect, and never more than they can see in RepairKeeper themselves. Customer names and contact details are separate choices. Device passcodes, signatures and uploaded files are never shared." },
+  { q: "Where does my customers' information go?", a: "Anything the assistant reads is sent to the company that provides it, which is Anthropic for Claude, and handled under your agreement with them. RepairKeeper only sends what you have chosen to share. If you share customer details, your own privacy notice should cover it." },
+  { q: "Do I need to be technical to set it up?", a: "No. Turn it on in Settings, copy one web address into Claude, sign in to RepairKeeper and tick what you want to share. There is no code and no API key." },
+  { q: "Do I have to use it?", a: "No. It is off until someone who manages your shop settings turns it on, and RepairKeeper works in full without it." },
+];
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://repairkeeper.co.uk" },
+    { "@type": "ListItem", position: 2, name: "AI Assistant", item: "https://repairkeeper.co.uk/repair-shop-ai-assistant" },
+  ],
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: questions.map(({ q, a }) => ({
+    "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a },
+  })),
+};
+---
+
+<BaseLayout
+  title="AI Assistant for Repair Shops | RepairKeeper"
+  description="Connect Claude to your repair shop software. Ask what is overdue, get repair handovers and have the admin done, with your approval on changes that matter."
+>
+  <Header />
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero-gradient relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-20">
+      <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-primary/5 blur-3xl animate-pulse-glow"></div>
+        <div class="absolute -bottom-24 -left-24 h-96 w-96 rounded-full bg-accent/5 blur-3xl animate-pulse-glow" style="animation-delay: 1.5s;"></div>
+      </div>
+      <div class="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <span class="mb-4 inline-block rounded-full bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary animate-fade-in">
+          AI Assistant
+        </span>
+        <h1 class="text-4xl font-extrabold tracking-tight text-dark sm:text-5xl animate-fade-up" style="animation-delay: 0.15s;">
+          Run your repair shop with an <span class="gradient-text">AI assistant</span>
+        </h1>
+        <p class="mx-auto mt-4 max-w-2xl text-lg text-slate-600 animate-fade-up" style="animation-delay: 0.3s;">
+          Connect Claude to RepairKeeper and ask about your repairs in plain English. It finds the answer or does the admin, and important changes wait for you to approve them.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4 animate-fade-up" style="animation-delay: 0.45s;">
+          <a href="https://app.repairkeeper.co.uk/register" class="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 text-base font-semibold text-white shadow-lg shadow-primary/25 transition-all hover:bg-primary-dark hover:shadow-xl hover:shadow-primary/30">
+            Start 14-day free trial
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+          </a>
+          <a href="/pricing" class="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3 text-base font-semibold text-slate-700 transition-all hover:border-primary/30 hover:text-primary">
+            View Pricing
+          </a>
+        </div>
+        <p class="mt-4 text-sm text-slate-500 animate-fade-up" style="animation-delay: 0.55s;">Included in Standard and Pro. 14-day free trial — card required at signup, cancel before day 14.</p>
+      </div>
+    </section>
+
+    <!-- Ask and get it done -->
+    <section class="py-20 sm:py-28 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <FeatureDetail
+            title="Like asking someone in the office"
+            subtitle="The answers are already in RepairKeeper. Your assistant finds them while you get on with the repair."
+            badge="How it helps"
+            items={[
+              { icon: "tracking", title: "Know what needs attention", description: "Ask for a daily briefing and get overdue repairs, what is due today and each technician's workload." },
+              { icon: "file-text", title: "Catch up on any repair", description: "Get the fault, diagnosis, parts and notes in a short summary before you take over a job or call the customer." },
+              { icon: "clipboard-list", title: "Hand over the admin", description: "Create tickets, add notes, update statuses, book visits and prepare quotes or invoices by asking." },
+              { icon: "bar-chart", title: "Understand your figures", description: "Compare turnaround, revenue or parts use between two periods, using the same figures as your Reports page." },
+            ]}
+          >
+            <AiConversation />
+          </FeatureDetail>
+        </div>
+      </div>
+    </section>
+
+    <!-- Examples -->
+    <section class="py-20 sm:py-28 bg-slate-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <SectionHeading title="Things you can ask" subtitle="Use your own words. There are no commands to learn." />
+        </div>
+        <div class="reveal stagger grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { icon: "calendar", title: "Start the day", ask: "Give me today's briefing. What should we tackle first?" },
+            { icon: "ticket", title: "Take in a repair", ask: "Create a ticket for Sam Patel: iPhone 13, cracked screen, needs it by Friday." },
+            { icon: "users", title: "Hand over a job", ask: "Summarise RK-1042 for whoever is taking it over." },
+            { icon: "send", title: "Keep customers informed", ask: "Draft an update for each customer whose repair is late, and let me check them first." },
+            { icon: "invoice", title: "Chase what you are owed", ask: "Which invoices are unpaid, oldest first?" },
+            { icon: "bar-chart", title: "Review the month", ask: "How did our turnaround last month compare with the month before?" },
+          ].map((item) => (
+            <div class="card-hover rounded-xl border border-slate-200 bg-white p-6">
+              <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <Icon name={item.icon} size={20} />
+              </div>
+              <h3 class="font-semibold text-dark">{item.title}</h3>
+              <p class="mt-1 text-sm text-slate-600">&ldquo;{item.ask}&rdquo;</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Control -->
+    <section class="py-20 sm:py-28 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <FeatureDetail
+            title="Helpful, but never in charge"
+            subtitle="Everyday edits happen when you ask. RepairKeeper holds the changes that could cost money or upset a customer until someone approves them."
+            badge="You stay in control"
+            reverse={true}
+            items={[
+              { icon: "shield", title: "Approval on by default", description: "See exactly what it wants to do, then approve or deny it. Prefer it to get on with the job? Switch off any approval in Settings." },
+              { icon: "lock", title: "Share only what you want", description: "Only basic repair details are ticked to begin with. Customer details, notes and invoices stay private unless you add them." },
+              { icon: "team", title: "Your staff rules still apply", description: "Everyone connects with their own login. If a technician can't see invoices, neither can their assistant." },
+              { icon: "clipboard-list", title: "A record of what it did", description: "Look back over 90 days of lookups, changes and approvals, and disconnect an assistant at any time." },
+            ]}
+          >
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg" role="img" aria-label="Example settings: four kinds of change need approval, and basic repair details are shared while customer details are not.">
+              <p class="text-sm font-semibold text-dark">Ask me before</p>
+              <ul class="mt-3 divide-y divide-slate-100 text-sm">
+                {["Messages and notifications", "Financial changes", "Deletions and removals", "Staff invitations and permissions"].map((label) => (
+                  <li class="flex items-center justify-between gap-3 py-2.5">
+                    <span class="text-slate-700">{label}</span>
+                    <span class="rounded-full bg-success/10 px-2 py-0.5 text-xs font-medium text-success">Approval on</span>
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-6 text-sm font-semibold text-dark">What it can see</p>
+              <ul class="mt-3 divide-y divide-slate-100 text-sm">
+                {[["Repair references, devices and statuses", true], ["Customer names", false], ["Phone numbers and email", false], ["Invoices and payments", false]].map(([label, on]) => (
+                  <li class="flex items-center justify-between gap-3 py-2.5">
+                    <span class="text-slate-700">{label}</span>
+                    <span class:list={["rounded-full px-2 py-0.5 text-xs font-medium", on ? "bg-primary/10 text-primary" : "bg-slate-100 text-slate-600"]}>{on ? "Shared" : "Not shared"}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </FeatureDetail>
+        </div>
+      </div>
+    </section>
+
+    <!-- Setup -->
+    <section class="py-20 sm:py-28 bg-slate-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <SectionHeading title="Connected in three steps" subtitle="No code, and no API key to look after." />
+        </div>
+        <ol class="reveal stagger grid gap-6 sm:grid-cols-3">
+          {[
+            { title: "Turn it on", desc: "Enable access in RepairKeeper under Settings, AI Integrations, and copy your server address." },
+            { title: "Add it to Claude", desc: "Paste the address into Claude as a custom connector, then sign in to RepairKeeper." },
+            { title: "Choose and ask", desc: "Tick what you want to share, then ask your first question." },
+          ].map((step, index) => (
+            <li class="rounded-xl border border-slate-200 bg-white p-6">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">{index + 1}</span>
+              <h3 class="mt-4 font-semibold text-dark">{step.title}</h3>
+              <p class="mt-1 text-sm text-slate-600">{step.desc}</p>
+            </li>
+          ))}
+        </ol>
+        <p class="mt-8 text-center text-slate-600">
+          Follow the <a href="/blog/connect-ai-assistant" class="font-semibold text-primary hover:underline">full setup guide</a>, which also covers what the assistant can't do yet.
+        </p>
+      </div>
+    </section>
+
+    <!-- Related features -->
+    <section class="py-20 sm:py-28 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <SectionHeading title="It works with what is already in RepairKeeper" subtitle="Your assistant uses the same records your team does, so there is nothing to copy or set up twice." />
+        </div>
+        <div class="reveal stagger grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { icon: "ticket", title: "Repair ticket software", desc: "Look up a repair, summarise it for a handover, add notes and move it along.", href: "/repair-ticket-software" },
+            { icon: "invoice", title: "Quoting & invoicing", desc: "Find what is unpaid and prepare quotes and invoices, with approval before money changes.", href: "/repair-shop-invoicing-software" },
+            { icon: "team", title: "Team permissions", desc: "Each assistant follows the permissions of the person using it, so access rules still apply.", href: "/repair-shop-team-management" },
+          ].map((item) => (
+            <a href={item.href} class="card-hover block rounded-xl border border-slate-200 bg-white p-6 transition-colors hover:border-primary/30">
+              <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <Icon name={item.icon} size={20} />
+              </div>
+              <h3 class="font-semibold text-dark">{item.title}</h3>
+              <p class="mt-1 text-sm text-slate-600">{item.desc}</p>
+              <span class="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary">Learn more <Icon name="arrow-right" size={14} /></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 sm:py-28 bg-slate-50">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <SectionHeading title="AI assistant questions" badge="FAQ" />
+        </div>
+        <div class="reveal stagger space-y-3">
+          {questions.map((item) => (
+            <details class="group rounded-xl border border-slate-200 bg-white transition-all hover:border-primary/30">
+              <summary class="flex cursor-pointer items-center justify-between px-6 py-4 text-left">
+                <span class="pr-4 text-base font-semibold text-dark group-open:text-primary">{item.q}</span>
+                <svg class="h-5 w-5 shrink-0 text-slate-400 transition-transform group-open:rotate-180 group-open:text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-6 pb-4">
+                <p class="text-sm leading-relaxed text-slate-600">{item.a}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="relative overflow-hidden bg-dark py-20 sm:py-28">
+      <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+        <div class="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-primary/20 blur-3xl"></div>
+        <div class="absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-accent/20 blur-3xl"></div>
+      </div>
+      <div class="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <div class="reveal">
+          <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            See what your shop can tell you
+          </h2>
+          <p class="mx-auto mt-4 max-w-2xl text-lg text-slate-400">
+            Start a 14-day free trial on Standard, connect Claude and ask what needs attention today.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <a href="https://app.repairkeeper.co.uk/register" class="inline-flex items-center gap-2 rounded-lg bg-primary px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-primary/25 transition-all hover:bg-primary-light hover:shadow-xl hover:shadow-primary/30">
+              Start 14-day free trial
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+            </a>
+          </div>
+          <p class="mt-4 text-sm text-slate-500">
+            Card required &mdash; cancel any time before day 14 and you won't be charged. <a href="/pricing" class="text-primary-light hover:underline">See pricing</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
+</BaseLayout>
