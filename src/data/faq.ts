@@ -87,7 +87,7 @@ export const faqs: FAQItem[] = [
   {
     question: "Can I use an AI assistant with RepairKeeper?",
     answer:
-      "Yes, on Standard and above. Connect your own Claude account, then ask about your repairs in plain English or have it do the admin, such as creating a ticket or drafting customer updates. You choose what it can see. Customer messages, financial changes, deletions and staff access wait for your approval unless you switch that off. It's optional, and off until you turn it on.",
+      "Yes, on every paid plan. Connect your own Claude account, then ask about your repairs in plain English or have it do the admin, such as creating a ticket or drafting customer updates. You choose what it can see. Customer messages, financial changes, deletions and staff access wait for your approval unless you switch that off. It's optional, and off until you turn it on.",
   },
   {
     question: "Can I integrate RepairKeeper with other tools?",

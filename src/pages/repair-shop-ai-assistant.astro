@@ -9,7 +9,7 @@ import AiConversation from "@components/AiConversation.astro";
 
 const questions = [
   { q: "Which AI assistants work with RepairKeeper?", a: "Claude, from Anthropic. RepairKeeper connects using MCP, an open standard for linking assistants to other software, so more can follow. If you use a different assistant, tell us which one." },
-  { q: "Which plans include it, and does it cost extra?", a: "It is included in Standard, Pro and Enterprise at no extra RepairKeeper charge, and you can use it during a free trial of those plans. You need your own Claude account. Claude's free plan can connect to RepairKeeper, although Anthropic sets its own usage limits." },
+  { q: "Which plans include it, and does it cost extra?", a: "It is included in every paid plan at no extra RepairKeeper charge, and you can use it during your free trial. Questions about turnaround, revenue and technicians' workload need Standard or above, because those plans include Reports. You need your own Claude account. Claude's free plan can connect to RepairKeeper, although Anthropic sets its own usage limits." },
   { q: "Can it message customers or change invoices without asking?", a: "Not unless you allow it. Customer messages, financial changes, deletions and staff access all wait for approval to begin with. Someone who manages your shop settings can switch off any of those approvals if you would rather it got on with the job." },
   { q: "What can it see?", a: "Only what each person chooses to share when they connect, and never more than they can see in RepairKeeper themselves. Customer names and contact details are separate choices. Device passcodes, signatures and uploaded files are never shared." },
   { q: "Where does my customers' information go?", a: "Anything the assistant reads is sent to the company that provides it, which is Anthropic for Claude, and handled under your agreement with them. RepairKeeper only sends what you have chosen to share. If you share customer details, your own privacy notice should cover it." },
@@ -66,7 +66,7 @@ const faqJsonLd = {
             View Pricing
           </a>
         </div>
-        <p class="mt-4 text-sm text-slate-500 animate-fade-up" style="animation-delay: 0.55s;">Included in Standard and Pro. 14-day free trial — card required at signup, cancel before day 14.</p>
+        <p class="mt-4 text-sm text-slate-500 animate-fade-up" style="animation-delay: 0.55s;">Included in every paid plan. 14-day free trial — card required at signup, cancel before day 14.</p>
       </div>
     </section>
 
@@ -82,7 +82,7 @@ const faqJsonLd = {
               { icon: "tracking", title: "Know what needs attention", description: "Ask for a daily briefing and get overdue repairs, what is due today and each technician's workload." },
               { icon: "file-text", title: "Catch up on any repair", description: "Get the fault, diagnosis, parts and notes in a short summary before you take over a job or call the customer." },
               { icon: "clipboard-list", title: "Hand over the admin", description: "Create tickets, add notes, update statuses, book visits and prepare quotes or invoices by asking." },
-              { icon: "bar-chart", title: "Understand your figures", description: "Compare turnaround, revenue or parts use between two periods, using the same figures as your Reports page." },
+              { icon: "bar-chart", title: "Understand your figures", description: "Compare turnaround, revenue or parts use between two periods, using the same figures as your Reports page. Needs Standard or above." },
             ]}
           >
             <AiConversation />
@@ -243,7 +243,7 @@ const faqJsonLd = {
             See what your shop can tell you
           </h2>
           <p class="mx-auto mt-4 max-w-2xl text-lg text-slate-400">
-            Start a 14-day free trial on Standard, connect Claude and ask what needs attention today.
+            Start a 14-day free trial, connect Claude and ask what needs attention today.
           </p>
           <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
             <a href="https://app.repairkeeper.co.uk/register" class="inline-flex items-center gap-2 rounded-lg bg-primary px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-primary/25 transition-all hover:bg-primary-light hover:shadow-xl hover:shadow-primary/30">
