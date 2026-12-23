@@ -15,7 +15,7 @@ import Footer from "@components/Footer.astro";
       <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <header class="mb-12">
           <h1 class="text-4xl font-extrabold text-dark sm:text-5xl">Privacy Policy</h1>
-          <p class="mt-4 text-sm text-slate-500">Last updated: 16 November 2026</p>
+          <p class="mt-4 text-sm text-slate-500">Last updated: 23 December 2026</p>
           <p class="mt-6 text-lg leading-relaxed text-slate-600">
             This policy explains what personal data RepairKeeper collects, how we use it, how long we keep it, and the rights you have under UK data protection law. We've aimed to write it plainly. If anything is unclear, email us.
           </p>
@@ -137,6 +137,20 @@ import Footer from "@components/Footer.astro";
             To request deletion of stored Google Contacts connection data or help exercising your data rights, email <a href="mailto:support@repairkeeper.co.uk?subject=Google%20Contacts%20data%20deletion">support@repairkeeper.co.uk</a> and identify your RepairKeeper organisation. We will verify your authority to make the request and handle it under this policy's deletion and rights provisions.
           </p>
 
+          <h3 id="ai-assistants">AI assistant connections</h3>
+          <p>
+            Connecting an AI assistant, such as Claude, is optional and off by default. A shop user with permission to manage settings turns it on for the shop. Each person then connects their own assistant account and chooses which kinds of information to share. An assistant can only reach what that person can reach in RepairKeeper, and never receives device passcodes, signatures or uploaded files.
+          </p>
+          <p>
+            When the assistant looks something up, RepairKeeper sends the information requested to the company that provides it. Depending on the permissions chosen, this can include your customers' names, contact details, repair records, messages and invoices. You choose that provider and it handles the information under your agreement with it. It is not our sub-processor. As the data controller for your customers' information, you are responsible for deciding whether to share it this way and for covering it in your own privacy notice.
+          </p>
+          <p>
+            We store the name of the connected app, the permissions granted, when it was last used and a record of the requests it made. That record is kept for 90 days and shows the type of request, not the information returned. For changes an assistant asks to make, we also store the details of the change and its result, encrypted, for 90 days after the request expires. We do not use this information to train AI models.
+          </p>
+          <p>
+            A connection lasts up to 30 days. You can revoke it, or turn off access for the whole shop, under Settings &gt; AI Integrations. This stops further access. It does not delete information already sent to the provider, which you manage through your account with them.
+          </p>
+
           <h2>4. How we use your data, and our legal basis</h2>
           <p>We rely on the following legal bases under Article 6 of the UK GDPR:</p>
 
@@ -148,6 +162,7 @@ import Footer from "@components/Footer.astro";
             <li>Sending transactional emails (verification, password reset, invoices, product notifications)</li>
             <li>Providing customer support</li>
             <li>Providing the optional Google Calendar and Google Contacts connections when an authorised shop user enables them</li>
+            <li>Providing the optional AI assistant connections when an authorised shop user enables them</li>
           </ul>
 
           <h3>Legitimate interests (Art 6(1)(f))</h3>

@@ -1,0 +1,93 @@
+---
+import BlogLayout from "@layouts/BlogLayout.astro";
+---
+
+<BlogLayout
+  title="Connect Claude to Your Repair Shop | RepairKeeper"
+  description="Ask Claude what is overdue, hand over a repair or update a ticket. How to connect an AI assistant to RepairKeeper, choose what it can see, and approve what it does."
+  date="2026-12-23"
+  dateFormatted="23 December 2026"
+  readTime="6 min read"
+  slug="connect-ai-assistant"
+  headline="Connect your AI assistant to your repair shop"
+  subtitle="Ask about your repairs in plain English, and have your assistant do the admin in RepairKeeper. You choose what it can see and which changes wait for your approval."
+  gradientWord="AI assistant"
+  ctaHref="https://app.repairkeeper.co.uk/settings?tab=ai-integrations"
+  ctaLabel="Open AI Integrations"
+  ctaNote="Available on Standard and above. You need permission to manage shop settings to turn it on."
+>
+  <p>You are at the bench with a phone in pieces and someone calls to ask about their laptop. Or it is Monday morning and you want to know what is late before the shop opens. The answers are in RepairKeeper, but finding them means stopping what you are doing.</p>
+  <p>Now you can ask your AI assistant instead. Connect Claude to RepairKeeper and it can look up your repairs, summarise a job, pull together your figures and update records for you.</p>
+
+  <p><strong>AI Integrations is open to every shop on Standard and above.</strong> There is no extra RepairKeeper charge. You use your own Claude account, and it stays off until someone who manages your shop settings turns it on.</p>
+
+  <h2>What you can ask</h2>
+  <p>Ask the way you would ask someone in the office. For example:</p>
+  <ul>
+    <li>&ldquo;What is overdue, and who is working on it?&rdquo;</li>
+    <li>&ldquo;Summarise RK-1042 for whoever is taking it over.&rdquo;</li>
+    <li>&ldquo;Create a ticket for Sam Patel: iPhone 13, cracked screen, needs it by Friday.&rdquo;</li>
+    <li>&ldquo;Add a note to RK-1042 that the customer is happy to wait for an original part.&rdquo;</li>
+    <li>&ldquo;How did our turnaround last month compare with the month before?&rdquo;</li>
+    <li>&ldquo;Draft an update for each customer whose repair is late, and let me check them first.&rdquo;</li>
+  </ul>
+  <p>It can work with tickets, customers, quotes, invoices, stock, enquiries, your diary and your wiki, if you share them. RepairKeeper also gives Claude some ready-made requests, including a daily briefing, a ticket handover and a list of unpaid invoices.</p>
+
+  <h2>You decide what it can see</h2>
+  <p>When you connect, RepairKeeper shows a list of permissions. Only basic repair details are ticked to begin with: references, devices, statuses and dates. Customer names, contact details, notes, invoices and everything else stay private unless you tick them. Reading and changing are separate choices, so you can let an assistant look without letting it touch anything.</p>
+  <p>Each person connects with their own RepairKeeper login, and an assistant can never do more than that person can. If a technician cannot see invoices, neither can their assistant. Device passcodes, signatures and uploaded files are never shared with an assistant.</p>
+
+  <h2>Important changes wait for you</h2>
+  <p>Everyday edits, such as adding a note, happen when you ask for them. Four kinds of change wait for someone to approve them first:</p>
+  <ul>
+    <li><strong>Messages and notifications</strong>, including anything a customer would receive</li>
+    <li><strong>Financial changes</strong>, such as invoices, payments and prices</li>
+    <li><strong>Deletions and removals</strong></li>
+    <li><strong>Staff invitations and permissions</strong></li>
+  </ul>
+  <p>You get a link to a page in RepairKeeper showing exactly what the assistant wants to do. Approve it and it happens once. Deny it and nothing changes.</p>
+  <p>If you would rather your assistant got on with it, someone who manages shop settings can switch off any of the four. RepairKeeper then carries out those changes without asking, although Claude may still check with you itself. We suggest leaving them on until you have seen how it handles your shop.</p>
+
+  <h2>Set it up</h2>
+  <h3>1. Turn it on for your shop</h3>
+  <p>In RepairKeeper, go to <strong>Settings &rarr; AI Integrations</strong> and choose <strong>Enable shop access</strong>. The page then shows your <strong>Server URL</strong>. Copy it.</p>
+
+  <h3>2. Add RepairKeeper to Claude</h3>
+  <ol>
+    <li>On a computer, open <a href="https://claude.ai/customize/connectors">Customize &rarr; Connectors</a> in Claude.</li>
+    <li>Choose <strong>Add</strong>, then <strong>Add custom connector</strong>.</li>
+    <li>Paste the Server URL and continue. Keep the sign-in method Claude suggests, then choose <strong>Add</strong>.</li>
+    <li>Connect, and sign in to RepairKeeper if asked.</li>
+    <li>Choose your shop, tick what you want to share and select <strong>Allow selected access</strong>.</li>
+  </ol>
+  <p>Claude's free plan currently allows one custom connector. On Claude Team or Enterprise, an owner adds RepairKeeper for the organisation first, then each person connects with their own login. Claude's guide to <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">custom connectors</a> has the latest steps.</p>
+
+  <h3>3. Start with a question</h3>
+  <p>Begin with something you already know the answer to, such as &ldquo;Which repairs are overdue in RepairKeeper?&rdquo;. Once you trust the answers, try a small change.</p>
+  <p>A connection lasts up to 30 days, then you sign in again. To share more or less, connect again and change your choices.</p>
+
+  <h2>See what it did, or stop it</h2>
+  <p>AI Integrations keeps a 90-day record of what assistants looked up and changed, who they were working for, and what was approved or refused. Managers see the whole shop. Everyone else sees their own.</p>
+  <p>You can revoke one connection there at any time. Turning off shop access disconnects every assistant at once.</p>
+
+  <h2>Before you share customer details</h2>
+  <p>Anything your assistant reads is sent to the company that provides it, and handled under its terms. That is Anthropic if you use Claude. Check your account's privacy settings, share only what the job needs, and make sure your own privacy notice covers it if you share customer information. Our <a href="/privacy#ai-assistants">privacy policy</a> explains what RepairKeeper stores.</p>
+  <p>Assistants also make mistakes. Check figures before you act on them, and read an approval before you accept it.</p>
+
+  <h2>What it does not do yet</h2>
+  <ul>
+    <li>It cannot send priced repair options, handle trade-ins or set up recurring invoices. Those are still done in RepairKeeper.</li>
+    <li>It cannot see photos or other uploaded files.</li>
+    <li>RepairKeeper does not prompt your assistant when something happens. It looks when you ask.</li>
+    <li>Your subscription, API keys and connected accounts stay out of its reach.</li>
+  </ul>
+  <p>Using a different assistant? RepairKeeper uses MCP, an open standard for connecting assistants to other software, but we need to set up each app first. Tell us which one you use.</p>
+  <p>If you build your own tools, the <a href="/api-reference">REST API</a> is still there and works as before.</p>
+
+  <p>We would like to know what you ask it, especially when it gets something wrong. Email <a href="mailto:support@repairkeeper.co.uk">support@repairkeeper.co.uk</a> or use Help &amp; Support in RepairKeeper.</p>
+
+  <Fragment slot="cta-text">
+    <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Ask your shop a question</h2>
+    <p class="mt-4 text-lg text-slate-400">Turn on AI Integrations, connect Claude and start with what is overdue.</p>
+  </Fragment>
+</BlogLayout>
