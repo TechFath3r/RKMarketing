@@ -4,6 +4,13 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 29 December 2026
+
+### Team
+- **Choose who sees revenue** — Revenue, VAT and customer spending in Reports are now shown only to owners and admins. To share them with someone else, an owner can turn on View Revenue for that person in Settings → Team.
+
+---
+
 ## 23 December 2026
 
 ### AI integrations
