@@ -4,6 +4,13 @@ Selected features and improvements for repair shops. Newest updates first.
 
 ---
 
+## 30 December 2026
+
+### Scheduling
+- **Book callouts from a new ticket** — If you repair at the customer's home or business, you can now choose Callout as the customer visit when you create a ticket. The visit appears as a callout in your connected Google Calendar and in customer emails, so there is no need to retitle it. The On site visit type is now called Callout everywhere.
+
+---
+
 ## 29 December 2026
 
 ### Team
